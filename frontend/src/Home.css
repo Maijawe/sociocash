@@ -1,0 +1,82 @@
+.outer-div {
+    background-color: rgb(169, 194, 169);
+    padding: 20px;
+    text-align: center;
+  }
+
+.mess{
+color: red;
+
+  }
+  
+  .inner-div {
+    background-color: rgb(190, 55, 55);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+    height: 300px;
+    width: 600px;
+    border-radius: 10px;
+   
+  }
+  .dash{
+    padding-bottom: 30px;
+    font-size: 2rem;
+  }
+  .button{
+    margin-top: 30px;
+  }
+  .butt{
+    margin-top: 30px;
+  }
+  .butt-2{
+    margin-left: 600px;
+    
+  }
+  .advance{
+    text-align: center;
+    padding-top: 100px;
+  }
+  .mb-3{
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+.switches{
+    padding-bottom: 10px;
+}
+  @media (max-width: 767px) {
+    .inner-div {
+
+        height: 220px;
+        width: 320px;
+       
+      }
+
+      .butt-2{
+        margin-left: 200px;
+        margin-bottom: 20px;
+        
+      }
+
+      .dash{
+
+        font-size: 1.3rem;
+        padding-top: 20px;
+      }
+
+      .dash-3{
+
+        font-size: 0.7rem;
+        margin-bottom: 20px;
+      }
+      .mb-3{
+        width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+  }
+
+
+  
